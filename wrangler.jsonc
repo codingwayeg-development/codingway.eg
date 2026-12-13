@@ -1,6 +1,7 @@
+
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "devspace-eg",
+  "name": "codingway-eg",
   "main": ".open-next/worker.js",
   "compatibility_date": "2025-04-01",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
@@ -9,6 +10,9 @@
     "binding": "ASSETS"
   },
   "services": [
-    { "binding": "WORKER_SELF_REFERENCE", "service": "devspace-eg" }
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "codingway-eg"
+    }
   ]
 }
