@@ -48,7 +48,7 @@ export async function pageMetadata(language: Language, page: SitePageName): Prom
     en: new URL(`/en${path}`, siteUrl).toString(),
     'x-default': new URL(path || '/', siteUrl).toString(),
   } : undefined
-  const image = siteUrl ? new URL('/codingway-logo-on-dark.png', siteUrl).toString() : undefined
+  const image = siteUrl ? new URL('/codingway-social-preview.png', siteUrl).toString() : undefined
   return {
     title, description,
     robots: { index: true, follow: true },
